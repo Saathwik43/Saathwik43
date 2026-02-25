@@ -9,7 +9,7 @@
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-saathwikm.me-blue?style=for-the-badge&logo=google-chrome)](https://saathwikm.me)
 [![Email](https://img.shields.io/badge/Email-saathwik43@gmail.com-red?style=for-the-badge&logo=gmail)](mailto:saathwik43@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saathwik%20Mailapalli-blue?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/saathwik-mailapalli)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Saathwik%20Mailapalli-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/saathwik-mailapalli-99ab62295/)
 
 ---
 
